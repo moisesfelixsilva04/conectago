@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Encontre profissionais de confiança em Trindade, Goiás.">
+  <title>ConectaGO | O profissional certo, perto de você</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="ConectaGO início"><span class="brand-mark">C</span><span>Conecta<span class="brand-go">GO</span></span></a>
+    <nav><a href="#servicos">Serviços</a><a href="#profissionais">Profissionais</a><a href="#cadastro">Seja profissional</a></nav>
+    <a class="nav-cta" href="#cadastro">Anunciar serviço</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="dot"></span> CONECTANDO TRINDADE, GOIÁS</span>
+        <h1>O profissional certo,<br><em>perto de você.</em></h1>
+        <p>Encontre profissionais para sua casa, seu negócio e seu dia a dia. Pesquise, compare e entre em contato diretamente.</p>
+        <form id="searchForm" class="search-box">
+          <label class="sr-only" for="searchInput">Qual serviço você procura?</label>
+          <span class="search-icon">⌕</span>
+          <input id="searchInput" type="search" placeholder="Ex.: pedreiro, eletricista, pintor..." autocomplete="off">
+          <button type="submit">Buscar profissionais</button>
+        </form>
+        <div class="hero-note"><span>✓</span> Comece encontrando profissionais da sua região</div>
+      </div>
+      <div class="hero-art" aria-label="Ilustração de ferramentas e serviços">
+        <div class="art-card art-main"><div class="art-symbol">⌂</div><strong>Seu próximo serviço<br>começa aqui.</strong><span>Trindade • Goiás</span></div>
+        <div class="art-card art-float"><span class="float-check">✓</span><div><b>Conexões locais</b><small>Cliente + profissional</small></div></div>
+        <div class="art-circle"></div><div class="art-grid"></div>
+      </div>
+    </section>
+
+    <section class="section categories-section" id="servicos">
+      <div class="section-heading"><div><span class="eyebrow">ENCONTRE O QUE PRECISA</span><h2>Explore os serviços</h2></div><p>Escolha uma categoria para ver profissionais disponíveis.</p></div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section class="section professionals-section" id="profissionais">
+      <div class="section-heading"><div><span class="eyebrow">GENTE DA NOSSA REGIÃO</span><h2>Profissionais cadastrados</h2></div><span class="result-count" id="resultCount">0 profissionais</span></div>
+      <div class="filter-row"><input id="filterInput" type="search" placeholder="Filtrar por nome, serviço ou cidade"><select id="categoryFilter" aria-label="Filtrar categoria"><option value="">Todas as categorias</option></select></div>
+      <div class="professional-grid" id="professionalGrid"></div>
+      <div class="empty-state" id="emptyState"><div class="empty-icon">⌕</div><h3>Ainda não há profissionais cadastrados</h3><p>Seja o primeiro a divulgar seu serviço no ConectaGO.</p><a class="button button-primary" href="#cadastro">Cadastrar profissional</a></div>
+    </section>
+
+    <section class="join-section" id="cadastro">
+      <div class="join-copy"><span class="eyebrow light">VOCÊ TRABALHA POR CONTA PRÓPRIA?</span><h2>Mais pessoas precisam conhecer o seu trabalho.</h2><p>Cadastre-se gratuitamente na primeira versão do ConectaGO e apresente seus serviços para clientes de Trindade.</p><div class="join-points"><span>✓ Cadastro gratuito</span><span>✓ Contato direto com clientes</span><span>✓ Divulgação na sua região</span></div></div>
+      <form class="provider-form" id="providerForm">
+        <h3>Cadastre seu serviço</h3><p class="form-intro">Preencha os dados para aparecer na busca.</p>
+        <label for="providerName">Nome do profissional *</label><input id="providerName" name="name" required maxlength="70" placeholder="Seu nome ou nome da empresa">
+        <label for="providerCategory">Categoria *</label><select id="providerCategory" name="category" required><option value="">Selecione uma categoria</option></select>
+        <label for="providerCity">Cidade de atendimento *</label><input id="providerCity" name="city" required value="Trindade" maxlength="60">
+        <label for="providerPhone">WhatsApp com DDD *</label><input id="providerPhone" name="phone" required inputmode="tel" placeholder="Ex.: 62999998888" maxlength="20">
+        <label for="providerDescription">Conte um pouco sobre seu serviço</label><textarea id="providerDescription" name="description" rows="3" maxlength="240" placeholder="Experiência, tipos de serviço, horários..."></textarea>
+        <button class="button button-primary button-full" type="submit">Cadastrar meu serviço</button>
+        <small class="privacy-note">Ao cadastrar, seus dados de contato ficarão visíveis para quem visitar esta demonstração.</small>
+        <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">C</span><span>Conecta<span class="brand-go">GO</span></span></a><p>Conectando clientes e profissionais em Trindade, Goiás.</p><small>© <span id="year"></span> ConectaGO. Projeto em fase inicial.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
